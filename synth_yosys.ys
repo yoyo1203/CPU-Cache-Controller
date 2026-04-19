@@ -1,0 +1,15 @@
+read_verilog -sv -DSYNTHESIS -I rtl rtl/cache_controller.sv
+hierarchy -top cache_controller
+
+# Run design sanity checks first.
+proc
+check
+
+# Generic synthesis flow (no technology library bound).
+synth -top cache_controller
+opt_clean -purge
+stat
+
+# Optional mapped view with ABC generic gates.
+abc -fast
+stat
