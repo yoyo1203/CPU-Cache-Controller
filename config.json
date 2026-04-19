@@ -1,0 +1,19 @@
+{
+  "DESIGN_NAME": "cache_controller",
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "VERILOG_FILES": "dir::src/cache_controller.sv",
+  "CLOCK_PORT": "clk",
+  "CLOCK_NET": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY": 0.45,
+  "RUN_LINTER": 1,
+  "RUN_CVC": 0,
+  "SYNTH_STRATEGY": "AREA 0",
+  "MAX_FANOUT_CONSTRAINT": 12,
+  "SYNTH_BUFFERING": 1,
+  "SYNTH_SIZING": 1,
+  "PL_RESIZER_MAX_SLEW_MARGIN": 20,
+  "PL_RESIZER_MAX_CAP_MARGIN": 20
+}
